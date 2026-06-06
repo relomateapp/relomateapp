@@ -1,16 +1,30 @@
-## Hi there 👋
+# RELO-MATE Landing Page
 
-<!--
-**relomateapp/relomateapp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository hosts the public GitHub Pages landing page for
+[RELO-MATE](https://relo-mate.vercel.app/), a source-grounded relocation
+checklist assistant.
 
-Here are some ideas to get you started:
+## Contents
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `index.html` - static landing page
+- `styles.css` - responsive page styling
+- `script.js` - mobile navigation and footer year
+- `assets/relo-mate-team-slide.png` - team slide exported from the project PDF
+
+## Preview Locally
+
+Open `index.html` in a browser, or run a small static server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Publish With GitHub Pages
+
+In the repository settings, enable GitHub Pages with:
+
+- Source: `Deploy from a branch`
+- Branch: `main`
+- Folder: `/ (root)`
