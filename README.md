@@ -1,30 +1,39 @@
-# RELO-MATE Landing Page
+# RELO-MATE
 
-This repository hosts the public GitHub Pages landing page for
-[RELO-MATE](https://relo-mate.vercel.app/), a source-grounded relocation
-checklist assistant.
+Source-grounded relocation checklist assistant for international students.
+**Landing page:** https://relomateapp.github.io/
+**Live app:** https://relo-mate.vercel.app/
 
-## Contents
+## What RELO-MATE Does
 
-- `index.html` - static landing page
-- `styles.css` - responsive page styling
-- `script.js` - mobile navigation and footer year
-- `assets/relo-mate-team-slide.png` - team slide exported from the project PDF
+- Turns relocation and visa requirements into a clear, step-by-step checklist
+- Keeps guidance connected to verified source notes
+- Tracks progress across documents, deadlines, and tasks
+- Answers follow-up questions with a lightweight source chatbot
 
-## Preview Locally
+## Supported Demo Journeys
 
-Open `index.html` in a browser, or run a small static server:
+- Indonesia to Taiwan
+- Poland to Vietnam
 
-```bash
-python3 -m http.server 8000
-```
+## Project Focus
 
-Then visit `http://localhost:8000`.
+RELO-MATE was built to make relocation feel manageable by combining:
 
-## Publish With GitHub Pages
+- structured checklist generation
+- source-grounded guidance
+- progress tracking
+- multilingual support
 
-In the repository settings, enable GitHub Pages with:
+## Team
 
-- Source: `Deploy from a branch`
-- Branch: `main`
-- Folder: `/ (root)`
+This project was created by the RELO-MATE team at National Taipei University:
+
+- Rokas Vilkauskas
+- Aido Luthfi Al Hakim
+- Emran Khan
+- Grzegorz Skiba
+
+## Repo Notes
+
+This repository is also used for the public GitHub Pages landing page for the app.
